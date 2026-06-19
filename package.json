@@ -1,0 +1,8 @@
+{
+  "name": "yarn-ts6-types-duplication",
+  "packageManager": "yarn@4.17.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
